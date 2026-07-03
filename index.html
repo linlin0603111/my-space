@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的生活学习空间</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <span class="brand-mark">L</span>
+        <span>我的空间</span>
+      </a>
+      <nav class="nav" aria-label="页面导航">
+        <a href="#timeline">动态</a>
+        <a href="#study">学习</a>
+        <a href="#album">相册</a>
+        <a href="#about">关于</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="window-card note-one">
+            <span>今天也要认真生活</span>
+          </div>
+          <div class="window-card note-two">
+            <span>阅读 42 分钟</span>
+          </div>
+          <div class="window-card photo-chip"></div>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">Life log & study notes</p>
+          <h1 id="hero-title">把日常、想法和学习进度放在一个会更新的小空间里。</h1>
+          <p>
+            像以前的 QQ 空间一样，写近况、存照片、记学习，但页面更干净，
+            也更适合长期整理。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#timeline">看最新动态</a>
+            <a class="secondary-action" href="#study">学习记录</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="status-strip" aria-label="空间状态">
+        <div>
+          <span class="status-label">最近更新</span>
+          <strong id="last-updated">读取中</strong>
+        </div>
+        <div>
+          <span class="status-label">记录数量</span>
+          <strong id="post-count">--</strong>
+        </div>
+        <div>
+          <span class="status-label">刷新状态</span>
+          <strong id="sync-status">等待同步</strong>
+        </div>
+      </section>
+
+      <section class="content-grid">
+        <section id="timeline" class="panel timeline-panel" aria-labelledby="timeline-title">
+          <div class="section-heading">
+            <p class="eyebrow">Timeline</p>
+            <h2 id="timeline-title">最新动态</h2>
+          </div>
+          <div id="timeline-list" class="timeline-list" aria-live="polite"></div>
+        </section>
+
+        <aside class="panel side-panel" aria-labelledby="mood-title">
+          <div class="section-heading">
+            <p class="eyebrow">Now</p>
+            <h2 id="mood-title">此刻状态</h2>
+          </div>
+          <div id="now-card" class="now-card"></div>
+          <div class="mini-board">
+            <div>
+              <span>本周关键词</span>
+              <strong id="week-keyword">整理</strong>
+            </div>
+            <div>
+              <span>想保持</span>
+              <strong id="habit">早睡</strong>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="study" class="section-band" aria-labelledby="study-title">
+        <div class="section-heading">
+          <p class="eyebrow">Study</p>
+          <h2 id="study-title">学习记录</h2>
+        </div>
+        <div id="study-list" class="study-list"></div>
+      </section>
+
+      <section id="album" class="section-band" aria-labelledby="album-title">
+        <div class="section-heading">
+          <p class="eyebrow">Album</p>
+          <h2 id="album-title">生活相册</h2>
+        </div>
+        <div id="album-list" class="album-list"></div>
+      </section>
+
+      <section id="about" class="about-section" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">这个空间怎么更新</h2>
+        </div>
+        <p>
+          当前页面会读取 <code>content.js</code> 中的内容，并每 60 秒自动刷新。
+          部署到 GitHub Pages、Vercel 或 Netlify 后，只要你更新内容文件，别人重新打开或等待自动刷新就能看到最新记录。
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Built for everyday memories.</span>
+      <button id="refresh-button" type="button">立即刷新</button>
+    </footer>
+
+    <script src="./content.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
